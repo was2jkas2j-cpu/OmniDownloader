@@ -1,0 +1,6 @@
+{
+  "name": "OmniDownloader",
+  "description": "Resilient multi-thread download manager and bandwidth orchestration console built for unstable and low-connectivity environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
